@@ -7,7 +7,7 @@ final class AppStore: ObservableObject {
     @Published var bodies: [BodyRecord] = []
     @Published var settings: AppSettings = AppSettings()
 
-    static var calendar: Calendar {
+    nonisolated static var calendar: Calendar {
         var c = Calendar(identifier: .gregorian)
         c.firstWeekday = 2
         return c
